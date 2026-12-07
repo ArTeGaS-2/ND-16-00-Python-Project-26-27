@@ -29,3 +29,12 @@ test_api.local.py
 .ipynb_checkpoints/
 .vscode/
 .idea/
+
+# Локальні файли викладача
+key.txt
+.luna/
+LunaAgent.exe
+CurrentPromptDon'tRead.txt
+Next_Step.txt
+Temp.txt
+MEMORY.md
